@@ -1,0 +1,19 @@
+[project]
+name = "media-catalog"
+version = "0.1.0"
+description = "Local media collection catalog and integrity tracker"
+authors = [{name = "Jim Horne"}]
+requires-python = ">=3.13,<3.14"
+
+dependencies = [
+    "typer",
+    "blake3",
+    "rich"
+]
+
+[project.scripts]
+media-catalog = "media_catalog.cli:app"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
